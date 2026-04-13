@@ -6,6 +6,12 @@ class DashboardController extends GetxController {
 
   var username = "".obs;
 
+   var selectedIndex = 0.obs;
+
+  void changeTab(int index) {
+    selectedIndex.value = index;
+  }
+
   @override
   void onInit() {
     super.onInit();
@@ -15,6 +21,6 @@ class DashboardController extends GetxController {
   }
 
   void logout() {
-    Get.find().logout(); // panggil dari AuthController
+    Get.find().logout(); // panggil from authcontroller
   }
 }

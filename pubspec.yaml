@@ -13,13 +13,13 @@ dependencies:
 
   cupertino_icons: ^1.0.6
 
-  # 🔥 STATE MANAGEMENT
+  # STATE MANAGEMENT
   get: ^4.6.6
 
-  # 🔥 HTTP API
+  # HTTP API
   http: ^1.2.0
 
-  # 🔥 STORAGE
+  # STORAGE
   get_storage: ^2.1.1
   shared_preferences: ^2.2.2
 
@@ -33,4 +33,14 @@ flutter:
   uses-material-design: true
 
   assets:
-    - assets/images/
+    - assets/images/cn.png
+    - assets/images/canteen_bg.png
+    - assets/images/nasigoreng.jpg
+    - assets/images/tehpucuk.png
+    - assets/images/ultra.png
+    - assets/images/milku.png
+    - assets/images/batagor.png
+    - assets/images/air.png 
+    - assets/images/esjeruk.png
+    - assets/images/escoklat.png
+    - assets/images/bublegu.png

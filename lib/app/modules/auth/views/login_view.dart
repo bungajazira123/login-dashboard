@@ -35,14 +35,19 @@ class LoginView extends GetView<AuthController> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.center,
                 children: [
-                  // 🔥 LOGO DARI ASSETS
-                  CircleAvatar(
-                    radius: 40,
-                    backgroundColor: Colors.orange.shade100,
+                  // logo from assets
+                  Container(
+                    width: 90,
+                    height: 90,
+                    decoration: BoxDecoration(
+                      color: Colors.orange,
+                      shape: BoxShape.circle,
+                    ),
                     child: Padding(
                       padding: EdgeInsets.all(8),
-                      child: Image.asset(
-                        'assets/images/cn.png', // ✅ pastikan path benar
+                      child: CircleAvatar(
+                        backgroundColor: Colors.white,
+                        backgroundImage: AssetImage('assets/images/cn.png'),
                       ),
                     ),
                   ),
@@ -69,7 +74,7 @@ class LoginView extends GetView<AuthController> {
 
                   SizedBox(height: 25),
 
-                  // EMAIL
+                  // email
                   TextField(
                     controller: controller.emailController,
                     decoration: InputDecoration(
@@ -86,7 +91,7 @@ class LoginView extends GetView<AuthController> {
 
                   SizedBox(height: 15),
 
-                  // PASSWORD
+                  // password
                   Obx(() => TextField(
                         controller: controller.passwordController,
                         obscureText: controller.isPasswordHidden.value,
@@ -112,7 +117,7 @@ class LoginView extends GetView<AuthController> {
 
                   SizedBox(height: 25),
 
-                  // BUTTON
+                  // button login
                   Obx(() => SizedBox(
                         width: double.infinity,
                         child: ElevatedButton(

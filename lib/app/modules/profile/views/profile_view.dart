@@ -26,7 +26,7 @@ class ProfileView extends GetView<ProfileController> {
             padding: EdgeInsets.all(16),
             child: Column(
               children: [
-                // FOTO / ICON
+                // foto / icon
                 CircleAvatar(
                   radius: 40,
                   backgroundColor: Colors.orange.shade100,
@@ -35,7 +35,7 @@ class ProfileView extends GetView<ProfileController> {
 
                 SizedBox(height: 20),
 
-                // NAMA
+                // nama
                 Obx(() => Text(
                       controller.name.value,
                       style: TextStyle(
@@ -46,7 +46,7 @@ class ProfileView extends GetView<ProfileController> {
 
                 SizedBox(height: 10),
 
-                // EMAIL
+                // email
                 Obx(() => Text(
                       controller.email.value,
                       style: TextStyle(color: Colors.grey),
@@ -54,7 +54,7 @@ class ProfileView extends GetView<ProfileController> {
 
                 SizedBox(height: 30),
 
-                // INFO CARD
+                // informasi user
                 Container(
                   width: double.infinity,
                   padding: EdgeInsets.all(16),
@@ -75,7 +75,7 @@ class ProfileView extends GetView<ProfileController> {
 
                 SizedBox(height: 30),
 
-                // LOGOUT BUTTON
+                // logout button
                 SizedBox(
                   width: double.infinity,
                   child: ElevatedButton(

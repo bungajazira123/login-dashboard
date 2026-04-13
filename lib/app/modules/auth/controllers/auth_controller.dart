@@ -45,13 +45,12 @@ class AuthController extends GetxController {
       var data = jsonDecode(response.body);
 
       if (response.statusCode == 200) {
-        // ✅ SIMPAN TOKEN
+        
         box.write("token", data['access_token']);
         box.write("user", data['user']);
 
         Get.snackbar("Success", data['message']);
 
-        // pindah ke dashboard
         Get.offAllNamed('/dashboard');
       } else {
         Get.snackbar("Error", data['message'] ?? "Login gagal");
@@ -78,10 +77,8 @@ class AuthController extends GetxController {
       print("Logout error: $e");
     }
 
-    // 🔥 WAJIB: hapus semua data
     box.erase();
 
-    // 🔥 WAJIB: kembali ke login & hapus semua halaman sebelumnya
     Get.offAllNamed('/login');
   }
 }
